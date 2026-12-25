@@ -2,7 +2,7 @@
 
 Reads Vietnamese e-invoices (PDF and XML), reconciles them against the books and prepares tax returns and financial statements. Calculations are deterministic, with no generative AI.
 
-This repository is an overview. Source code: [nowornever1206/ledgerflow-reconcile-source](https://github.com/nowornever1206/ledgerflow-reconcile-source).
+This repository is an overview only. The source code is private.
 
 **[Open the website](https://ledgerflow-bctc.vercel.app)**
 
